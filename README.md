@@ -1,21 +1,65 @@
-# 💫 About Me:
-📊 Aspiring Data Analyst — actively transitioning from MIS/Operations into Data Analytics
+<img src="./orbit.svg" width="100%" alt="Pushkar Singh · MIS Executive · Data analytics and reporting automation">
 
+I work with attendance, payroll and inventory data in Meerut, India. I build Excel automations and use Python and Power BI to explore questions in operations, retail and urban planning.
 
-## 🌐 Socials:
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/pushkar-singh8/) 
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-1264ba?style=flat-square)](https://www.linkedin.com/in/pushkar-singh8/)  [![Portfolio](https://img.shields.io/badge/GitHub-All_projects-123556?style=flat-square&logo=github)](https://github.com/pushkarsingh8?tab=repositories)
 
-# 💻 Tech Stack:
-![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![PowerShell](https://img.shields.io/badge/PowerShell-%235391FE.svg?style=for-the-badge&logo=powershell&logoColor=white) ![MicrosoftSQLServer](https://img.shields.io/badge/Microsoft%20SQL%20Server-CC2927?style=for-the-badge&logo=microsoft%20sql%20server&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) ![Power Bi](https://img.shields.io/badge/power_bi-F2C811?style=for-the-badge&logo=powerbi&logoColor=black) ![Portfolio](https://img.shields.io/badge/Portfolio-%23000000.svg?style=for-the-badge&logo=firefox&logoColor=#FF7139)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.shion.dev/api?username=pushkarsingh8&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=false)<br/>
-![](https://streak-stats.demolab.com/?user=pushkarsingh8&theme=tokyonight&hide_border=true)<br/>
-![](https://github-readme-stats.shion.dev/api/top-langs/?username=pushkarsingh8&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=false&layout=compact)
+### Selected projects
 
-### 🔝 Top Contributed Repo
-![](https://github-contributor-stats.vercel.app/api?username=pushkarsingh8&limit=5&theme=dark&combine_all_yearly_contributions=true)
+<table>
+<tr>
+<td width="50%" valign="top">
 
----
-[![](https://komarev.com/ghpvc/?username=pushkarsingh8&icon=0&color=0)](https://visitcount.itsvg.in)
+**🌊  [Flood risk explorer](https://github.com/pushkarsingh8/Flood-Risk-Overview-)**
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+Which catchments have the most high-risk segments? Explore rainfall, terrain and land use on an interactive map.
+
+`Power BI` `DAX` `Python`
+
+</td>
+<td width="50%" valign="top">
+
+**📅  [Attendance automation](https://github.com/pushkarsingh8/Smart-Excel-Based-Attendance-Tracker)**
+
+Match the current time to a class schedule and mark attendance in a colour-coded Excel workbook.
+
+`Python` `Excel`
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+**🛒  [Superstore sales](https://github.com/pushkarsingh8/Superstore-Dashboard-Analysis)**
+
+Did profit keep pace with sales? Compare yearly trends and explore sales across cities.
+
+`Pandas` `Matplotlib`
+
+</td>
+<td width="50%" valign="top">
+
+**📈  [COVID-19 in India](https://github.com/pushkarsingh8/covid-19-insights-dashboard)**
+
+Compare monthly case trends and reported deaths across Indian states from 2020 to 2022.
+
+`Python` `Pandas` `Matplotlib`
+
+</td>
+</tr>
+</table>
+
+### Toolkit
+
+![Tools](https://skillicons.dev/icons?i=python,mysql,git,github,vscode&theme=dark)
+<br>
+![Excel](https://img.shields.io/badge/Excel-107C41?style=for-the-badge) ![Power BI](https://img.shields.io/badge/Power_BI-F4CB44?style=for-the-badge) ![SQL Server](https://img.shields.io/badge/SQL_Server-16569A?style=for-the-badge) ![Pandas](https://img.shields.io/badge/Pandas-172650?style=for-the-badge&logo=pandas) ![Jupyter](https://img.shields.io/badge/Jupyter-17314F?style=for-the-badge&logo=jupyter)
+
+### GitHub activity
+
+<p align="center">
+<img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=pushkarsingh8&amp;theme=tokyonight" alt="GitHub statistics">
+<img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=pushkarsingh8&amp;theme=tokyonight" alt="Languages by repository">
+</p>
+
+<img width="100%" src="./snake.svg" alt="Animated contribution history for pushkarsingh8">
